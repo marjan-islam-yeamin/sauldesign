@@ -11,7 +11,7 @@ a{
 }
 .container{
 
-width: 1320px;
+width: 1200px;
 margin: 0 auto ;
 }
 /* All Common Css Ends Here */
@@ -42,11 +42,25 @@ justify-content: space-between;
 /* Hader part Ends hare */
 
 
-
+/* Banner Part Start Here */
 #bannerpart{
     background-color: #222831;
     padding-top: 163px;
     padding-bottom: 73px;
+}
+.bannerContent{
+    display: flex;
+    gap: 48px;
+}
+.bannerLeft{
+    margin-top: 39px;
+    margin-left: 90px;
+    position: relative;
+}
+.bannerLeft img{
+    position: absolute;
+    top: 50px;
+    left: -95px;
 }
 .bannerLeft h1{
      font-family: "Poppins", sans-serif;
@@ -61,3 +75,98 @@ justify-content: space-between;
  color: #00ADB5;
 
 }
+.bannerBtn{
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+    margin-top: 48px;
+}
+.bannerBtn button{
+    padding: 10px 32px ;
+    background: #00ADB5;
+    border: none;
+    border-radius: 24px;
+     font-family: "Poppins", sans-serif;
+     font-weight: 700;
+     font-size: 18px;
+     color: #EEEEEE;
+     text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.5);
+     cursor: pointer;
+}
+
+.bannerBtn button:hover{
+    background-color: #393E46;
+    opacity: 75%;
+    transition: linear all .3s;
+}
+/* Banner Part Ends Here */
+
+ /* About Part css Start Hare */
+#aboutpart{
+    background-color: #222831;
+    padding-top: 230px;
+    padding-bottom: 69px;
+}
+.bannerLeft h2{
+    font-family: "Poppins", sans-serif;
+     font-weight: 700;
+     font-size: 64px;
+     line-height: 96px;
+     color: #FFFFFF;
+
+}
+.aboutleft{
+    margin-top: 34px;
+}
+.aboutleft h2 span{
+
+ color: #00ADB5;
+
+
+}
+
+.aboutleft p{
+    font-family: "Poppins", sans-serif;
+     font-weight: 400;
+     font-size: 18px;
+     opacity: 75%;
+     margin-bottom: 10px;
+     width: 389px;
+     color: #FFFFFF;
+}
+.aboutleft h2{
+     font-family: "Poppins", sans-serif;
+     font-weight: 700;
+     font-size: 64px;
+     line-height: 96px;
+    color: #EEEEEE;
+}
+.aboutleft p span{
+    font-weight: 700;
+    font-size: 18px;
+     color: #EEEEEE;
+}
+.aboutContent {
+    display: flex;
+    gap: 180px;
+
+}
+
+.aboutleft img {
+  position: absolute;   
+  top: 1270px;
+  left: 485px;
+  right: 910px;
+
+}
+.aboutleftsong img{
+position: absolute;   
+  top: 1196px;
+  left: 170px;
+}
+ .aboutleftvector{
+position: absolute;   
+  top: 420px;
+  left: -161px;
+}
+ /* About Part css Ends Hare */
