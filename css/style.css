@@ -170,3 +170,66 @@ position: absolute;
   left: -161px;
 }
  /* About Part css Ends Hare */
+/* myWork Part Start Hare  */
+
+ #myWork{
+    background-color : #222831;
+    background-image: url("../images/vanga\ chad.png");
+    padding-top: 268px;
+    padding-bottom: 367px;
+    margin-top: 132px;
+ }
+ body {
+    background-color: #222831;
+}
+.myworkcontent h3{
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 64px;
+    color: #EEEEEE;
+    line-height: 96px;
+    margin-bottom: 10px;
+}
+
+.myworkcontent h3 span{
+    color: #00ADB5;
+}
+
+.buttonWork {
+
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+    margin-top: 16px;
+}
+.buttonWork button{
+    padding: 10px 32px;
+     background: #00ADB5 ;
+     border: none;
+     border-radius: 24px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color:#EEEEEE;
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+}
+
+.buttonWork button:hover{
+
+    background-color: rgba(57, 62, 70, 0.5);
+    transition: linear all .3s;
+}
+.box{
+    display: flex;
+     flex-direction: row;
+     gap: 48px;
+     margin-top: 48px;
+}
+.box img {
+    width: 368px;
+    height: 280px;
+    object-fit: cover;
+}
+
+/* myWork Part Ends Hare */
