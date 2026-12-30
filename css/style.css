@@ -282,7 +282,7 @@ position: absolute;
     gap: 48px;
 }
 
-form label{
+.form label{
     display: block;
 }
  .contactFlex{
