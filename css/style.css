@@ -106,6 +106,7 @@ justify-content: space-between;
     background-color: #222831;
     padding-top: 230px;
     padding-bottom: 69px;
+    /* position: relative; */
 }
 .bannerLeft h2{
     font-family: "Poppins", sans-serif;
@@ -421,7 +422,7 @@ position: absolute;
   }
   i{
     padding-right: 10px;
-  }
+  } 
   .boxTwo{
     position: absolute;
     top: 70px;
