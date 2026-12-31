@@ -458,57 +458,9 @@ position: absolute;
 
  /* futter part Ends Heare */
 
- /* Responsive Part Start Here */
-.container { max-width: 95%; }
-.bannerRight { flex: 1; min-width: 0; }
-.bannerRight img { max-width: 100%; height: auto; }
-
-@media (max-width: 1279px) {
-    .container { width: 90%; }
-    img { max-width: 100%; }
-
-    .bannerContent, .aboutContent, .messageContent { flex-direction: column; gap: 40px; }
-    #bannerpart, #aboutpart, #myWork, #sendMessage { padding: 60px 0; }
-    #myWork { margin-top: 0; }
-
-    .bannerLeft { margin: 0; }
-    .bannerLeft h1 { width: auto; font-size: clamp(36px, 10vw, 80px); line-height: 1.15; }
-    .bannerBtn { flex-wrap: wrap; }
-
-    .aboutleft { margin-top: 0; }
-    .aboutleft p { width: auto; }
-
-    .bannerLeft > img, .aboutleft img, .aboutleftvector,
-    .keyboard, .mail, .vitorimg { display: none; }
-
-    .myworkcontent h3, .aboutleft h2 { font-size: 40px; line-height: 1.3; }
-    .buttonWork, .box { flex-wrap: wrap; }
-    .box { gap: 24px; justify-content: center; }
-    .box img { height: auto; }
-
-    .messageLeft, .messageLeft h4 { width: auto; }
-    .messageLeft h4 { font-size: 40px; line-height: 1.3; }
-    .messageLeft .groupimg { display: block; margin: 0 auto; }
-    .contactFlex { flex-direction: column; gap: 16px; }
-    .name input, .email input, .messageBox textarea {
-        display: block; width: 100%; box-sizing: border-box;
-    }
-}
-
-@media (max-width: 1599px) {
-    #fotterPart { padding: 60px 0; }
-    .boxOne, .boxTwo, .boxThree {
-        position: static; width: auto; height: auto;
-        flex-wrap: wrap; justify-content: center;
-        padding: 0; margin-top: 24px; text-align: center;
-    }
-    .home, .about, .contact { width: auto; margin: 0 12px; }
-    .boxThree h5 { margin: 0; }
-}
-
-@media (max-width: 600px) {
-    #headerpart { padding: 24px 0; }
-    .headerContent { flex-direction: column; align-items: center; gap: 16px; }
-    .manus ul { gap: 20px; }
-}
-/* Responsive Part Ends Here */
+/* About part: problem solve */
+.aboutleft { position: relative; }
+.aboutleftsong img { top: -70px; left: -60px; }
+.aboutleft > img { top: -10px; left: 410px; right: auto; }
+.aboutleftvector { top: 360px; left: 200px; }
+.aboutleftvector img { top: 0; left: 0; right: auto; }
